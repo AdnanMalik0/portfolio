@@ -1,4 +1,18 @@
 ﻿const PROJECT_DETAILS = {
+  "calex-learner-data-platform": {
+    summary: "Built the Azure Databricks foundation for a large training-standards programme, enabling dependable reporting and future analytics. Bronze Delta tables preserve learning history, Silver maintains clean current records, and Ops tables control repeatable processing. Gold analytics and predictive modelling remain future scope.",
+    highlights: [
+      "Migrated millions of historical learning records, seeded append-only Bronze from the existing SQL history, and proved that Silver could be rebuilt from Bronze through reconciliation.",
+      "Built incremental learning-system API ingestion into Bronze using pagination, watermarks, schema checks, and hash-based change detection.",
+      "Transformed Bronze into Silver through explicit schemas and conditional merges, supported by Unity Catalog, Ops bookmarks, run logs, dry runs, and Delta-based recovery."
+    ],
+    assets: [
+      "Implemented Azure Databricks Python, PySpark, and SQL notebooks for repeatable ingestion and transformation.",
+      "An original architecture diagram showing Databricks notebooks, Unity Catalog, and the Bronze, Silver, and Ops Delta Lake layers.",
+      "Aggregate migration and reconciliation evidence without learner-level records, internal identifiers, or exact operational counts."
+    ],
+    noteFile: "project-details/calex-learner-data-platform.md"
+  },
   solubility: {
     summary: "This MSc dissertation project tackles a hard scientific prediction problem: estimating aqueous solubility from noisy experimental data. The work compares a broad spread of machine learning approaches, tests the effect of feature selection on model quality, and uses consensus modelling to improve final prediction quality.",
     highlights: [

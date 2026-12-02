@@ -22,6 +22,8 @@ Current coverage:
 - `mushroom-classification.md`
 - `iot-ev-fault-detection.md`
 - `workplace-reasoning-knowledge-base.md`
+- `task-tracker.md`
+- `calex-learner-data-platform.md`
 - `olympic-medal-prediction.md`
 - `brexit-vote-analysis.md`
 
@@ -29,6 +31,6 @@ Notes:
 - GitHub-backed files are based primarily on each repo's `README.md`
 - Where a README was thin, I also used clearly visible GitHub Repository file names and structure to make the note usable
 - Non-GitHub projects can also be added from local PDFs, HTML exports, or other source material
-- `masarif.md` is a direct local copy of the current GitHub `README.md`
-- `olympic-medal-prediction.md` and `brexit-vote-analysis.md` are source-summary notes from assignment briefs and are not currently mapped to portfolio cards in `index.html`
+- `masarif.md` follows the structure and content of the current GitHub `README.md`
+- `calex-learner-data-platform.md` is an independently written, sanitised public summary of a workplace implementation; confidential source documents and internal operational details are not included
 

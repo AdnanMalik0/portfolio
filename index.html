@@ -277,8 +277,9 @@
             <div class="exp-details" hidden>
               <ul class="exp-bullets">
                 <li>Built an Azure data engineering architecture using Azure Data Factory, Databricks, and Azure SQL Server to ingest, clean, and transform operational data into analytics-ready datasets — supporting business continuity and cloud transition strategy while reducing manual reporting effort.</li>
-                <li>Designed and implemented a GCP-based data solution using Cloud Run Functions, GCS, and BigQuery to ingest raw data from external APIs and transform it into structured, analytics-ready datasets.</li>
+                <li>Built Databricks and Delta Lake Bronze/Silver pipelines for millions of learner-history records, using incremental API ingestion, conditional merges, and validation to support training analytics and ML.</li>
                 <li>Developed machine learning models on larger training datasets to predict the likelihood of learners stalling during training, enabling earlier identification and more targeted support.</li>
+                <li>Designed and implemented a GCP-based data solution using Cloud Run Functions, GCS, and BigQuery to ingest raw data from external APIs and transform it into structured, analytics-ready datasets.</li>
                 <li>Applied SQL, Python, data modelling, and cleansing techniques within Databricks and Azure workflows to improve data quality and streamline downstream reporting.</li>
                 <li>Developed Qlik dashboards connected to BigQuery and Power BI reports connected to Azure SQL Server, with group-based and row-level security controls to ensure each user views only relevant data.</li>
                 <li>Designed dynamic Power BI dashboards to monitor Training Standards and delegate performance, using drill-through, slicers, KPI indicators, and automated refresh schedules via Power BI Service.</li>
@@ -345,14 +346,30 @@
         </div>
 
         <div class="project-filter fade-up">
-          <button class="filter-btn active" data-filter="all">All <span class="filter-count">17</span></button>
-          <button class="filter-btn" data-filter="ml">Data Engineering, ML &amp; AI <span class="filter-count">6</span></button>
+          <button class="filter-btn active" data-filter="all">All <span class="filter-count">18</span></button>
+          <button class="filter-btn" data-filter="ml">Data Engineering, ML &amp; AI <span class="filter-count">7</span></button>
           <button class="filter-btn" data-filter="analytics">Data Analysis <span class="filter-count">5</span></button>
           <button class="filter-btn" data-filter="bi">BI &amp; Visualisation <span class="filter-count">3</span></button>
           <button class="filter-btn" data-filter="engineering">Engineering &amp; Systems <span class="filter-count">3</span></button>
         </div>
 
         <div class="projects-grid">
+
+          <!-- Data Engineering: learner history platform -->
+          <article class="project-card fade-up" data-category="ml" data-project="calex-learner-data-platform">
+            <div class="project-banner cat-ml">
+              <img class="project-preview" src="assets/images/projects/calex-learner-data-platform.svg" alt="Abstract Databricks Bronze, Silver and Ops learning-data architecture" loading="lazy" onerror="this.remove()" onload="this.parentElement.classList.add('has-preview')">
+              <span class="project-abbr">LDP</span>
+              <span class="project-cat-badge">Data Engineering · Enterprise</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Data Engineering for Learner Analytics &amp; Machine Learning</h3>
+              <p class="project-desc">Built the Azure Databricks foundation for a large training-standards programme, consolidating millions of learning-history records for dependable reporting and future analytics. Seeded append-only <strong>Bronze</strong> Delta tables from historical SQL data, added incremental API ingestion, and maintained clean, current <strong>Silver</strong> tables through validated conditional merges. <strong>Ops</strong> tables provide watermarks, bookmarks, run logs, and recovery controls.</p>
+              <div class="project-tags">
+                <span class="tag">Azure Databricks</span><span class="tag">Delta Lake</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">SQL</span><span class="tag">Unity Catalog</span>
+              </div>
+            </div>
+          </article>
 
           <!-- ML 1 -->
           <article class="project-card fade-up" data-category="ml" data-project="solubility">

@@ -15,8 +15,9 @@ Rule:
 - Hero status: headline, page title, and Open Graph/Twitter titles are aligned to `Data Engineering · Applied ML & Analytics`; hero bio says 6+ years building cloud data solutions and pipelines alongside applied ML and Power BI delivery, with platform specifics kept in the stats and metadata; hero stats use a compact, left-aligned responsive 2×2 grid (`6+ Years Experience`, `Data Engineering — Databricks · ADF · BigQuery`, `Multi-Cloud`, `BI Platforms`), with the MSc badge intentionally retained in About/Education rather than the hero
 - Location and language status: hero and About show `Birmingham, United Kingdom`; English proficiency labels C1 and IELTS 7.5 were removed from both language lines
 - About positioning status: headline is now `Data Engineering · Applied ML & Analytics` without a badge row; Calex references are updated to `Data & Analytics Engineer` and the relevant work is highlighted in the paragraph text
-- Projects taxonomy status: the projects filter `Machine Learning & AI` is renamed `Data Engineering, ML & AI` (6 cards); IoT EV Fault Detection intentionally stays in `Engineering & Systems` (electrical engineering focus). Counts: All 17, Data Engineering/ML/AI 6, Data Analysis 5, BI & Visualisation 3, Engineering & Systems 3
-- Calex experience status: role title is `Data & Analytics Engineer`; the descriptor pill was removed and its content now leads the `.exp-tech` skill tags (`Databricks`, `Power BI`, `ML`) with duplicate tags removed and the broader `Azure Data Engineering` tag omitted as repetitive; bullets lead with Azure Databricks/ADF engineering, then ML (learner stall-risk), then BI delivery
+- Projects taxonomy status: the projects filter `Machine Learning & AI` is renamed `Data Engineering, ML & AI` (7 cards); IoT EV Fault Detection intentionally stays in `Engineering & Systems` (electrical engineering focus). Counts: All 18, Data Engineering/ML/AI 7, Data Analysis 5, BI & Visualisation 3, Engineering & Systems 3
+- Calex data-platform status: `Data Engineering for Learner Analytics & Machine Learning` now leads the project grid, backed by `project-details/calex-learner-data-platform.md`, embedded popup content, and `assets/images/projects/calex-learner-data-platform.svg`. Its public copy is deliberately generalised under the rules below, uses the project's actual Bronze/Silver/Ops/Gold vocabulary, and describes delivered historical migration plus incremental Bronze/Silver work only; planned Gold, ML, and Power BI score delivery are not claimed as implemented
+- Calex experience status: role title is `Data & Analytics Engineer`; the descriptor pill was removed and its content now leads the `.exp-tech` skill tags (`Databricks`, `Power BI`, `ML`) with duplicate tags removed and the broader `Azure Data Engineering` tag omitted as repetitive; bullets lead with Azure Databricks/ADF engineering, then a concise delivered Databricks/Delta Lake Bronze/Silver learner-history pipeline item, then the related ML item (learner stall-risk), followed by GCP and BI delivery
 - About Calex highlights: the Calex paragraph uses text-only bold highlights for Databricks, Azure Data Factory, GCP and Azure, applied machine learning models, and Power BI/Qlik reporting
 - Contact email status: visible address and both `mailto:` links use `work.adnanm@gmail.com`
 - Plan note merged: `C:\Users\adnan\.opencode\plan\portfolio-data-engineering-upgrade.md` decisions are now reflected here
@@ -28,7 +29,8 @@ Rule:
 - Recognition nav status: the top navigation now includes a `Recognition` anchor that jumps to the awards/recognition section
 - Recognition evidence status: certificate links are now attached inside the recognition cards for the RSS commendation, SRM merit, and SRM appreciation items
 - Certificate follow-up reminder: add `Encore Award` and `Reward of Excellence` certificate files to `assets/certificates/` and link them into the recognition section when available
-- Project screenshots status: `assets/images/projects/` is still empty, so project preview images currently fall back when missing
+- Project screenshots status: `assets/images/projects/calex-learner-data-platform.svg` is the original, sanitised architecture preview for the new data-platform card. The other project preview placeholders still use their intended abbreviation fallback when their image is missing
+- Confidential-source rule for the Calex work: `databricks project/` contains private workplace reference documents and confidential notebook exports. The supplied Markdown exports appeared patched to use secret-scope calls in a targeted 2026-12-02 scan, but their handover documents record historical literal-credential exposure in earlier notebooks and uploads; rotation must not be assumed complete. It is excluded in `.gitignore`, must never be committed or deployed, and should preferably live outside the portfolio repository. Public portfolio content must not reproduce exact counts, names, credentials, infrastructure paths, notebook code, real learner records, or proprietary screenshots. Use only independently worded, aggregate descriptions such as `millions of historical learning-status records`, plus newly drawn abstract diagrams. Approximation reduces disclosure risk but is not legal clearance; user review and applicable employment/NDA obligations still apply. Do not upload the private source folder or notebook exports to GitHub, including a private repository. A repository can contain only independently authored, sanitised artefacts after the user has approved that scope
 - Masarif status: GitHub and live demo links are now present in the project card and spotlight flow
 - Project spotlight status: project cards now open a centered single-column popup/modal with inline markdown content, external links, and internal popup scrolling
 - Project deep-link status: project popups now sync with `#project-*` URL hashes, auto-open when a matching project hash is visited, and expose a copy-link action inside the popup
@@ -60,6 +62,8 @@ Projects listed in the portfolio that currently do **not** have a GitHub link in
 - Mushroom Classification: Edible or Poisonous
 - IoT EV Fault Detection & Battery Monitoring
 - Workplace Reasoning Knowledge Base in Prolog
+- Olympic Medal Prediction With Statistical Learning (card added 2026-06-22)
+- Brexit Vote Analysis With Logistic Regression (card added 2026-06-22)
 
 Projects listed in the portfolio that still **do not have matching local note coverage from the currently available source docs**:
 - None at the moment
@@ -84,8 +88,7 @@ Projects already covered by local GitHub-derived markdown notes:
 
 Additional local source-note files created from documents currently present in `Resumes & Certs/Project with no GitHub links/`, but **not mapped to current portfolio cards**:
 
-- Olympic Medal Prediction With Statistical Learning
-- Brexit Vote Analysis With Logistic Regression
+- None at the moment — Olympic Medal Prediction and Brexit Vote Analysis were promoted to project cards on 2026-06-22 (commit `a9f05cb`), with spotlight entries in `main.js` and embedded notes in `project-note-content.js`
 
 ## Source-Mapping Notes
 
@@ -94,8 +97,8 @@ Additional local source-note files created from documents currently present in `
 - `CW 1 Statistical Learning - Seppo.pdf` maps cleanly to `Mushroom Classification: Edible or Poisonous`
 - `IOT BASED REALTIME FAULT DETECTION AND TRANSMISSION OF ELECTRIC VEHICLE.pdf` maps cleanly to `IoT EV Fault Detection & Battery Monitoring`
 - `KRR - Brandon Benette.pdf` maps cleanly to `Workplace Reasoning Knowledge Base in Prolog`
-- `CW 2 Statistical Learning - Seppo.pdf` is an Olympic medal prediction assignment brief and does **not** match any current project card title in `index.html`
-- `CW 3 Statistical Learning - Seppo.pdf` is a Brexit logistic-regression assignment brief and does **not** match any current project card title in `index.html`
+- `CW 2 Statistical Learning - Seppo.pdf` is an Olympic medal prediction assignment brief; it now maps to the `Olympic Medal Prediction With Statistical Learning` project card (added 2026-06-22)
+- `CW 3 Statistical Learning - Seppo.pdf` is a Brexit logistic-regression assignment brief; it now maps to the `Brexit Vote Analysis With Logistic Regression` project card (added 2026-06-22)
 - All current no-GitHub project cards now have matching local source documents and markdown notes
 
 ## Requested Next Steps
@@ -117,6 +120,25 @@ Chunked implementation plan:
 ## Latest Change Log
 
 ### 2026-12-02
+
+- Aligned the Calex experience bullets at the user's direction: the learner-history pipeline bullet now ends with `support training analytics and ML`, and the existing learner stall-risk machine-learning bullet immediately follows it before the GCP item
+- Added one concise Calex experience bullet for the delivered Databricks/Delta Lake Bronze/Silver learner-history pipelines: millions of records, incremental API ingestion, conditional merges, and validation supporting training analytics and future ML. Older broader Azure and Databricks bullets did not specifically name this implementation
+- Renamed the first project to **Data Engineering for Learner Analytics & Machine Learning** across the card, popup note, architecture diagram, and current project documentation. The stable project key `calex-learner-data-platform`, asset filename, and deep link remain unchanged; the case study still explicitly distinguishes future ML from delivered engineering
+- Reworked the Calex data-platform card, popup summary/highlights, and full case study to use the project's actual **Bronze, Silver, Ops, and Gold** vocabulary. The business case now leads into the initial Silver copy, repeatable Bronze seed/rebuild, incremental API-to-Bronze ingestion, conditional Bronze-to-Silver merges, and clearly separated future Gold scope
+- Recreated `assets/images/projects/calex-learner-data-platform.svg` as an original Databricks-specific architecture diagram: generic learning API and historical SQL sources, Spark/Python/PySpark/SQL notebooks, Bronze/Silver/Ops Delta Lake tables, Unity Catalog, secret-backed connections, and Delta recovery. It explicitly marks Gold analytics, model training, and scoring as future, not delivered
+- Checked the local popup: the card and diagram load, all 11 rewritten sections and four tables render, embedded content exactly matches its Markdown source, obsolete public `raw`/`curated` layer labels were removed, and JavaScript syntax checks pass
+- Reviewed all 11 confidential source Markdown files (5,110 lines) at the user's request without publishing their values. Identified employer-confidential business information, production infrastructure identifiers, personal-data schemas, two account/email identifiers, operational metrics, proprietary implementation logic, and historical credential exposure documented in the handover. A targeted scan found no literal secret values in the supplied patched exports; rotation remains unresolved in the documents
+- Expanded the data-platform case study in `project-details/calex-learner-data-platform.md` and the embedded popup content: added the business case, initial migration rationale, Bronze/Silver-layer behaviour tables, distinct source watermark versus Silver bookmark controls, and a table explaining the final delivered outputs
+- Clarified in the popup that the final delivery is queryable Delta datasets, operational metadata, and controlled notebooks—not a new Power BI interface or live scoring application. Gold model datasets, MLflow promotion, and score delivery remain explicitly future work
+- Re-verified locally that the expanded Markdown exactly matches its embedded copy, the popup renders all 11 sections and three explanatory tables, the diagram link works, and the JavaScript parses
+
+- Added `Data Engineering for Learner Analytics & Machine Learning` as the first project card, increasing counts to All 18 and Data Engineering, ML & AI 7; the next visible projects remain Solubility and Serial Killers
+- Created `project-details/calex-learner-data-platform.md`, the matching `PROJECT_DETAILS` entry, and an embedded popup copy in `assets/js/project-note-content.js`
+- Added original abstract architecture art at `assets/images/projects/calex-learner-data-platform.svg`; it scales to the browser viewport and contains only generic component labels
+- Excluded the confidential `databricks project/` source folder in `.gitignore`; no confidential source documents were added to the site or Git index
+- The new public write-up follows a conservative disclosure policy: generic system/organisation descriptions, approximate scale only, no exact operational counts, no names/IDs/credentials/infrastructure identifiers, no notebook code or proprietary screenshots, and no claim that planned Gold/ML/Power BI scoring components are deployed
+- Deferred the stall-risk model project because the supplied documents show design/planned phases rather than model implementation/evaluation evidence; the existing broad Calex ML experience bullet remains pending separate source confirmation
+- Verified locally in the in-app browser: 18 cards and 7 in the ML filter, expected three-card default, expanded filter counts, embedded full note, loaded SVG preview, direct `#project-calex-learner-data-platform` auto-open, diagram HTTP 200, no horizontal diagram overflow, and no console errors
 
 - Removed `Glue` from the hero Data Engineering badge, now `Databricks · ADF · BigQuery`; retained it in the LatentView skills and experience where it reflects actual AWS work
 - Tightened the hero stats columns to fit their content on larger screens, removing the excessive empty space between them; retained balanced two-column wrapping on small screens
@@ -146,6 +168,7 @@ Chunked implementation plan:
 - Verified locally that the certificate totals now show 19 overall, 7 under Data Engineering, ML & AI, and 4 under Data & Tools; the expanded filter includes the new card, and the linked PDF returns 200 with valid PDF content
 - A live-site audit earlier in this session confirmed all then-linked certificates worked; remaining coverage gaps are `LatentView Data Services Foundation`, `Reward of Excellence`, and `Encore Award`
 - The same audit found that the public Task Tracker GitHub link returns 404 and that all 17 project screenshot placeholders return 404 before their intended fallback behaviour
+- Tracker maintenance: corrected the `GitHub Coverage Check` and `Source-Mapping Notes` sections, which still listed Olympic Medal Prediction and Brexit Vote Analysis as unmapped source notes even though both became project cards on 2026-06-22 (commit `a9f05cb`)
 
 ### 2026-06-22
 
@@ -270,12 +293,14 @@ Chunked implementation plan:
 
 - **Live URL**: `https://adnanmalik0.github.io/portfolio`
 - **Deployment method**: GitHub Pages branch publishing from `main` root
-- **Last confirmed live check**: 2026-04-20 — site loads fully, all sections visible (hero, about, experience, 14 project cards, education, certifications, awards, contact), navigation anchors intact, no broken elements detected
+- **Last confirmed live check**: 2026-12-02 — the deployed site serves the previously pushed data-engineering repositioning (title, hero stats, location, and 17 projects); the new data-platform card is not deployed yet
+- **Current local preview**: 2026-12-02 — http://127.0.0.1:8000/ (or open `index.html`); contains the new data-platform card, 18 projects, passing popup/deep-link/filter checks, and the sanitised architecture SVG
 
 ## Next Likely Work Items
 
-- Add the two planned Calex projects once details are ready: `Calex Learner Analytics Platform — Databricks Medallion Architecture` (bronze/silver/gold → Power BI) and `Learner Stall-risk Prediction Model — Calex UK`; both go in the `Data Engineering, ML & AI` projects umbrella and take the first two visible project slots. Do not add before the user supplies final details
-- For the medallion project, add an abstract architecture diagram (sources → bronze → silver → gold → Power BI / ML); use aggregate metrics, anonymised schemas, and no real learner data or sensitive screenshots
+- Reconcile the existing Calex experience bullet stating `Developed machine learning models ... predict ... learners stalling` with actual implementation evidence. The supplied MLOps documents describe model design and roadmap, not trained/evaluated models or automated score delivery; do not use them as evidence for the current bullet without separate confirmation
+- Add `Learner Stall-risk Prediction Model — Calex UK` only when implementation/evaluation evidence is available, or explicitly label it design-stage if the user requests a design project. The current evidence supports target/label definitions, planned feature engineering, MLflow champion/challenger design, and future weekly scoring, but no model-performance results or production outcome
+- `Data Engineering for Learner Analytics & Machine Learning` was added 2026-12-02 as the implemented portion of the previously planned medallion project; do not expand its scope beyond the supplied delivery evidence without new source material
 - Add `Reward of Excellence` and `Encore Award` certificate files and attach them in the recognition section
 - Add project screenshots to `assets/images/projects/`
 - Test the popup/modal reading flow in a browser, especially the longer `project-details/masarif.md` note and mobile scrolling
