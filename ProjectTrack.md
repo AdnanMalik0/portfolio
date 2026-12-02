@@ -12,10 +12,19 @@ Rule:
 - Main files: `index.html`, `assets/css/style.css`, `assets/js/main.js`, `assets/js/project-note-content.js`
 - Version control status: Git is initialised locally on `main`, the current `origin` remote is `git@github.com:AdnanMalik0/portfolio.git`, and the branch has been pushed to GitHub
 - Current site status: portfolio structure is built and populated with real content
+- Hero status: headline, page title, and Open Graph/Twitter titles are aligned to `Data Engineering · Applied ML & Analytics`; hero bio says 6+ years building cloud data solutions and pipelines alongside applied ML and Power BI delivery, with platform specifics kept in the stats and metadata; hero stats use a compact, left-aligned responsive 2×2 grid (`6+ Years Experience`, `Data Engineering — Databricks · ADF · BigQuery`, `Multi-Cloud`, `BI Platforms`), with the MSc badge intentionally retained in About/Education rather than the hero
+- Location and language status: hero and About show `Birmingham, United Kingdom`; English proficiency labels C1 and IELTS 7.5 were removed from both language lines
+- About positioning status: headline is now `Data Engineering · Applied ML & Analytics` without a badge row; Calex references are updated to `Data & Analytics Engineer` and the relevant work is highlighted in the paragraph text
+- Projects taxonomy status: the projects filter `Machine Learning & AI` is renamed `Data Engineering, ML & AI` (6 cards); IoT EV Fault Detection intentionally stays in `Engineering & Systems` (electrical engineering focus). Counts: All 17, Data Engineering/ML/AI 6, Data Analysis 5, BI & Visualisation 3, Engineering & Systems 3
+- Calex experience status: role title is `Data & Analytics Engineer`; the descriptor pill was removed and its content now leads the `.exp-tech` skill tags (`Databricks`, `Power BI`, `ML`) with duplicate tags removed and the broader `Azure Data Engineering` tag omitted as repetitive; bullets lead with Azure Databricks/ADF engineering, then ML (learner stall-risk), then BI delivery
+- About Calex highlights: the Calex paragraph uses text-only bold highlights for Databricks, Azure Data Factory, GCP and Azure, applied machine learning models, and Power BI/Qlik reporting
+- Contact email status: visible address and both `mailto:` links use `work.adnanm@gmail.com`
+- Plan note merged: `C:\Users\adnan\.opencode\plan\portfolio-data-engineering-upgrade.md` decisions are now reflected here
 - Resume status: `resume.pdf` exists in project root and is linked in the site
 - Photo status: `assets/images/photo.jpg` exists and is linked in the site
 - Certificates status: local certificate files exist in `assets/certificates/`
-- Certificates UI status: the certificates section now supports category filters aligned to the site's existing taxonomy (`BI & Visualisation`, `Machine Learning & AI`, `Data & Tools`, `Recognition`)
+- Certificates UI status: the certificates section now supports category filters (`BI & Visualisation`, `Data Engineering, ML & AI`, `Data & Tools`, `Recognition`)
+- Certificate priority rule: Databricks and other major cloud-platform-related certifications are high-value and must lead their relevant certificate category, ahead of the remaining certificates; preserve the separate curated default `All` view unless explicitly asked to change it
 - Recognition nav status: the top navigation now includes a `Recognition` anchor that jumps to the awards/recognition section
 - Recognition evidence status: certificate links are now attached inside the recognition cards for the RSS commendation, SRM merit, and SRM appreciation items
 - Certificate follow-up reminder: add `Encore Award` and `Reward of Excellence` certificate files to `assets/certificates/` and link them into the recognition section when available
@@ -106,6 +115,37 @@ Chunked implementation plan:
 - Chunk 5: verify the updated JavaScript and modal hooks
 
 ## Latest Change Log
+
+### 2026-12-02
+
+- Removed `Glue` from the hero Data Engineering badge, now `Databricks · ADF · BigQuery`; retained it in the LatentView skills and experience where it reflects actual AWS work
+- Tightened the hero stats columns to fit their content on larger screens, removing the excessive empty space between them; retained balanced two-column wrapping on small screens
+- Compacted the hero stats block, reduced its vertical spacing, and left-aligned every stat with the rest of the hero content
+- Updated the hero bio opening to `building cloud data solutions and pipelines`
+- Removed the `Contract title: Data & Systems Analyst` qualifier from the Calex experience card and deleted its unused CSS
+- Removed the redundant About badge row (`Databricks`, `Azure Data Factory`, `Power BI`, `Python`) and its unused CSS; the Calex work remains highlighted directly in the paragraph text
+- Removed the standalone `Azure Data Engineering` skill tag from the Calex experience card as repetitive; `Databricks` is now the first skill tag
+- Changed the contact email and both `mailto:` links to `work.adnanm@gmail.com`
+- Added text-only bold highlighting to the About paragraph for the user's Calex work: Databricks, Azure Data Factory, GCP/Azure, applied ML models, and Power BI/Qlik reporting
+- Removed the Calex glowing descriptor pill and its CSS/animation; moved `Azure Data Engineering`, `Databricks`, `Power BI`, and `ML` to the beginning of the experience skill tags and removed duplicates
+- Verified locally that the descriptor markup/CSS is gone, all 11 Calex tags are unique, the About highlights render, and both email links use the new address
+- Aligned the hero, `<title>`, and Open Graph/Twitter titles to `Data Engineering · Applied ML & Analytics`; rewrote the hero bio and meta descriptions around data engineering and applied ML
+- Updated experience wording from 5+ to 6+ years across the hero, About, and metadata (3 years 8 months + 2 years 4 months = 6 years)
+- Changed location in hero and About to `Birmingham, United Kingdom`; removed `C1` and `IELTS 7.5` from the language lines
+- Rebuilt the hero stats as a responsive 2×2 grid with a dedicated `Data Engineering` badge (`Databricks · ADF · Glue · BigQuery`); removed the MSc badge from the hero only, retaining it in About/Education
+- Verified the hero in both themes locally with no console errors; metadata, location, languages, stats, and year counts were checked in the DOM
+- Repositioned the portfolio toward data engineering: About headline changed to `Data Engineering · Applied ML & Analytics` with Databricks / Azure Data Factory / Power BI / Python badges, and the intro copy now leads with data engineering
+- Renamed the Selected Projects filter `Machine Learning & AI` to `Data Engineering, ML & AI`; IoT EV Fault Detection deliberately remains in Engineering & Systems
+- Updated the Calex UK experience card to `Data & Analytics Engineer`, added a glowing descriptor pill (`Azure Data Engineering · Databricks · Power BI · ML`) with a gentle glow-pulse animation and reduced-motion fallback, kept the contract title as a qualifier, and rewrote bullets to lead with Azure Databricks/ADF engineering, then ML stall-risk modelling, then BI delivery
+- Merged the plan-mode note (`portfolio-data-engineering-upgrade.md`) into this tracker; the two Calex projects remain parked below until details arrive
+- Added the `Databricks Fundamentals Accreditation` certificate to the certifications grid under `Data Engineering, ML & AI`, issued by Databricks and dated December 2026
+- Linked the new card to `assets/certificates/2308_3_1882983_1796212044_Databricks - Generic.pdf` and ranked it first in the Data Engineering/ML/AI group, ahead of `Data Scientist with Python Track`
+- Renamed the certificates-only `Machine Learning & AI` filter to `Data Engineering, ML & AI`; the separate project filters remain unchanged
+- Added a durable certificate-ordering rule to this file and an implementation note beside `certOrderRank`: Databricks and major cloud-platform-related certifications lead their relevant category before the remaining certificates
+- Verified locally that Databricks is first in both the collapsed and expanded Data Engineering, ML & AI views, while the curated default `All` view remains unchanged
+- Verified locally that the certificate totals now show 19 overall, 7 under Data Engineering, ML & AI, and 4 under Data & Tools; the expanded filter includes the new card, and the linked PDF returns 200 with valid PDF content
+- A live-site audit earlier in this session confirmed all then-linked certificates worked; remaining coverage gaps are `LatentView Data Services Foundation`, `Reward of Excellence`, and `Encore Award`
+- The same audit found that the public Task Tracker GitHub link returns 404 and that all 17 project screenshot placeholders return 404 before their intended fallback behaviour
 
 ### 2026-06-22
 
@@ -234,6 +274,8 @@ Chunked implementation plan:
 
 ## Next Likely Work Items
 
+- Add the two planned Calex projects once details are ready: `Calex Learner Analytics Platform — Databricks Medallion Architecture` (bronze/silver/gold → Power BI) and `Learner Stall-risk Prediction Model — Calex UK`; both go in the `Data Engineering, ML & AI` projects umbrella and take the first two visible project slots. Do not add before the user supplies final details
+- For the medallion project, add an abstract architecture diagram (sources → bronze → silver → gold → Power BI / ML); use aggregate metrics, anonymised schemas, and no real learner data or sensitive screenshots
 - Add `Reward of Excellence` and `Encore Award` certificate files and attach them in the recognition section
 - Add project screenshots to `assets/images/projects/`
 - Test the popup/modal reading flow in a browser, especially the longer `project-details/masarif.md` note and mobile scrolling

@@ -916,25 +916,27 @@ document.addEventListener('DOMContentLoaded', () => {
     const name = card.querySelector('.cert-name')?.textContent?.trim() || '';
     const category = card.dataset.category || inferCertCategory(card);
 
+    // Databricks and major cloud-platform certifications lead their category.
     const explicitOrder = {
       'Certificate of Commendation — MSc Poster Session': 1,
       'Certificate of Merit — Best Project, TechKnow-2016': 2,
       'Certificate of Appreciation — Technical Presentation': 3,
-      'Data Scientist with Python Track': 4,
-      'Applied Machine Learning: Foundations': 5,
-      'Machine Learning Advanced Certification Training': 6,
-      'Claude 101': 7,
-      'Future-Proof Your Career with AI': 8,
-      'Advanced SQL for Data Scientists': 9,
-      'Get Started Building in Power BI': 10,
-      'Copilot in Power BI': 11,
-      'Discover Data Analysis': 12,
-      'Certificate of Attendance - Power BI QA Course': 13,
-      'Microsoft Learn Achievement': 14,
-      'SQL': 15,
-      'Big Data Hadoop and Spark Developer': 16,
-      'Analytics Bootcamp 101': 17,
-      'LatentView Data Services Foundation': 18
+      'Databricks Fundamentals Accreditation': 4,
+      'Data Scientist with Python Track': 5,
+      'Applied Machine Learning: Foundations': 6,
+      'Machine Learning Advanced Certification Training': 7,
+      'Claude 101': 8,
+      'Future-Proof Your Career with AI': 9,
+      'Advanced SQL for Data Scientists': 10,
+      'Get Started Building in Power BI': 11,
+      'Copilot in Power BI': 12,
+      'Discover Data Analysis': 13,
+      'Certificate of Attendance - Power BI QA Course': 14,
+      'Microsoft Learn Achievement': 15,
+      'SQL': 16,
+      'Big Data Hadoop and Spark Developer': 17,
+      'Analytics Bootcamp 101': 18,
+      'LatentView Data Services Foundation': 19
     };
 
     if (explicitOrder[name]) {
