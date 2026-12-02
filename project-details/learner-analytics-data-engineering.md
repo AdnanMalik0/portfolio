@@ -36,7 +36,7 @@ The implemented architecture uses ordinary Azure Databricks engineering componen
 | Unity Catalog | Organise the platform's schemas and tables and provide the access-control boundary |
 | Databricks secret-backed connections | Supply credentials to notebooks without embedding their values in this public summary |
 
-[View the abstract Databricks architecture diagram](./assets/images/projects/calex-learner-data-platform.svg)
+[View the abstract Databricks architecture diagram](./assets/images/projects/learner-analytics-data-engineering.svg)
 
 ## Initial Historical Migration
 
