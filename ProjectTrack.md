@@ -121,6 +121,7 @@ Chunked implementation plan:
 
 ### 2026-12-02
 
+- Deployed the user-approved release by pushing `main`: feature commit `a7c0ee6` and final neutral-URL correction `677decc`. GitHub Pages workflow `46933782183` completed successfully for `677decc`; public HTTP and browser checks then passed for the new project, popup, diagram, and experience bullets
 - Removed `Calex` from every public project slug and asset URL at the user's request. The public deep link is now `#project-learner-analytics-data-engineering`; its note is `project-details/learner-analytics-data-engineering.md`, and its architecture asset is `assets/images/projects/learner-analytics-data-engineering.svg`. The original Calex-prefixed public slug is retired
 - Aligned the Calex experience bullets at the user's direction: the learner-history pipeline bullet now ends with `support training analytics and ML`, and the existing learner stall-risk machine-learning bullet immediately follows it before the GCP item
 - Added one concise Calex experience bullet for the delivered Databricks/Delta Lake Bronze/Silver learner-history pipelines: millions of records, incremental API ingestion, conditional merges, and validation supporting training analytics and future ML. Older broader Azure and Databricks bullets did not specifically name this implementation
@@ -294,7 +295,7 @@ Chunked implementation plan:
 
 - **Live URL**: `https://adnanmalik0.github.io/portfolio`
 - **Deployment method**: GitHub Pages branch publishing from `main` root
-- **Last confirmed live check**: 2026-12-02 — the deployed site serves the previously pushed data-engineering repositioning (title, hero stats, location, and 17 projects); the new data-platform card is not deployed yet
+- **Last confirmed live check**: 2026-12-02 — final release commit `677decc` deployed successfully through GitHub Pages workflow `46933782183`; verified live project title, 18-card total, full popup/business case, updated Calex experience bullets, neutral project deep link, diagram HTTP 200/SVG content type, and absence of the retired Calex-prefixed public slug
 - **Current local preview**: 2026-12-02 — http://127.0.0.1:8000/ (or open `index.html`); contains the new data-platform card, 18 projects, passing popup/deep-link/filter checks, and the sanitised architecture SVG
 
 ## Next Likely Work Items
